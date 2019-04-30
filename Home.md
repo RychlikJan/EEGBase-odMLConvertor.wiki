@@ -15,7 +15,7 @@ Data package is a working label for a folder with metadata and data to convert.
 Data package structure:
 The package has to contains a folder called "Data" with Brain Vision data inside (.eeg, .vhdr, .vmrk), and file metadata.xml. The file metadata have to contains data in odML format any version. 
 
-
+### Script Startup
 The tool is runnable with one mandatory argument and one optional argument.
 
 The mandatory argument is a path to the data package, where are "metadata" and folder "Data" and convert them to NIX/odML. If the path enters into a folder, which is not data package, check all folders inside. If the folders inside id a data package, try to convert the value of this folder. By this way, it is possible to convert more than one data package. The path has to be written without last separator.
